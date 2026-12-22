@@ -22,6 +22,7 @@
 <li>Vos photos de cible ne partent chez l'éditeur que si vous l'acceptez et appuyez sur « Envoyer les photos » (section 4).</li>
 <li>Les vidéos sont analysées sur votre téléphone. Aucune n'est envoyée à l'éditeur (section 5).</li>
 <li>La mesure d'utilisation (Microsoft Clarity) n'est activée que si vous l'acceptez (section 9).</li>
+<li>Votre avis ne part chez l'éditeur que lorsque vous appuyez sur « Envoyer » (section 10).</li>
 <li>Il n'y a pas de publicité et vos données ne sont pas vendues.</li>
 </ul>
 <h2 id="s3">3. Données enregistrées sur votre téléphone</h2>
@@ -69,7 +70,7 @@
 <h2 id="s7">7. Compte Google et sauvegarde (facultatif)</h2>
 <p>Base légale : l'exécution du service que vous demandez.</p>
 <p>En vous connectant, vous autorisez l'application à recevoir de Google votre identifiant, votre adresse e-mail, votre nom et votre photo. Votre mot de passe Google n'est jamais transmis à l'application.</p>
-<p>Quand vous lancez une synchronisation, l'application copie dans un dossier « ArcheryScoreData » de votre Google Drive : votre profil, vos séances et votre ressenti, vos mesures de posture, votre matériel, vos hausses, vos séances types, vos badges d'examen, vos stages, vos jeux et tournois, avec les noms des joueurs ajoutés. Les photos et les vidéos n'y sont pas copiées. Quand vous supprimez une séance, un stage, un jeu ou un tournoi, l'application en retire le contenu de ce dossier, tout de suite si le téléphone est en ligne, sinon à la synchronisation suivante. Il n'y reste qu'un identifiant et la date de suppression, pour prévenir vos autres appareils. Google Drive peut garder les anciennes versions des fichiers pendant un temps limité, selon ses propres règles. L'autorisation demandée (drive.file) ne donne accès qu'aux fichiers créés par l'application. L'éditeur n'a pas accès à votre Drive.</p>
+<p>Quand vous lancez une synchronisation, l'application copie dans un dossier « ArcheryScoreData » de votre Google Drive : votre profil, vos séances et votre ressenti, vos mesures de posture, votre matériel, vos hausses, vos séances types, vos badges d'examen, vos stages, vos jeux et tournois, avec les noms des joueurs ajoutés, votre objectif de saison et vos réglages (thème, langue, chronomètre, vidéo différée, affichage, tutoriels déjà vus). Vos choix de confidentialité et le calibrage de la caméra restent sur chaque téléphone. Les photos et les vidéos n'y sont pas copiées. Quand vous supprimez une séance, un stage, un jeu ou un tournoi, l'application en retire le contenu de ce dossier, tout de suite si le téléphone est en ligne, sinon à la synchronisation suivante. Il n'y reste qu'un identifiant et la date de suppression, pour prévenir vos autres appareils. Google Drive peut garder les anciennes versions des fichiers pendant un temps limité, selon ses propres règles. L'autorisation demandée (drive.file) ne donne accès qu'aux fichiers créés par l'application. L'éditeur n'a pas accès à votre Drive.</p>
 <p>Vous pouvez supprimer ce dossier depuis Google Drive et retirer l'accès de l'application sur <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 <p>Les données reçues de Google servent uniquement à la connexion, à la sauvegarde, à votre profil, aux amis et aux matchs. Elles ne sont ni vendues ni utilisées pour de la publicité, conformément aux règles Google API Services User Data Policy, y compris les exigences « Limited Use ».</p>
 <h2 id="s8">8. Amis et matchs sur deux téléphones (facultatif)</h2>
@@ -97,14 +98,15 @@
 <p>Déclaration de confidentialité de Microsoft : <a href="https://microsoft.com/privacy/privacystatement">microsoft.com/privacy/privacystatement</a></p>
 <h2 id="s10">10. Votre avis et vos e-mails</h2>
 <p>Base légale : l'intérêt légitime de l'éditeur à répondre à vos messages et à améliorer l'application.</p>
-<p>Le bouton d'avis prépare un e-mail dans votre messagerie. Rien ne part avant que vous l'envoyiez vous-même. Il contient votre note, vos remarques, la capture d'écran que vous avez choisie, la version de l'application, celle d'Android et le modèle du téléphone : vous pouvez tout relire et modifier. L'éditeur reçoit aussi votre adresse e-mail. Sa boîte est hébergée par Google (Gmail).</p>
+<p>Votre avis ne part que lorsque vous appuyez sur « Envoyer ». Sont envoyés : votre note, vos remarques, la capture d'écran que vous avez choisie, la version de l'application, celle d'Android et le modèle du téléphone. L'application retire les informations attachées à l'image (lieu, date). Votre nom, votre e-mail et votre compte n'y figurent pas, sauf si vous les écrivez dans vos remarques ou s'ils sont visibles sur la capture. L'avis est reçu sur un serveur de l'éditeur, en France, et copié dans ses sauvegardes, dont une en Suisse. Votre adresse IP sert à acheminer l'envoi ; le serveur de l'éditeur ne l'enregistre pas.</p>
+<p>Si vous écrivez un e-mail à l'éditeur, il reçoit votre adresse et votre message. Sa boîte est hébergée par Google (Gmail).</p>
 <h2 id="s11">11. Destinataires et transferts hors de l'Union européenne</h2>
 <ul>
 <li>Google (connexion, Drive, ML Kit, Gmail, et reconnaissance vocale si votre téléphone utilise la sienne) : selon les règles de confidentialité de Google, avec des transferts possibles vers les États-Unis. Voir <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
 <li>Supabase Pte. Ltd., Singapour (comptes, amis, matchs) : hébergement à Paris chez Amazon Web Services. Des accès depuis l'extérieur de l'Union restent possibles ; ils sont encadrés par les clauses contractuelles types de la Commission européenne (décision 2021/914).</li>
 <li>Microsoft Ireland Operations Limited (Clarity) : stockage sur Microsoft Azure, avec transfert possible vers Microsoft Corporation aux États-Unis, encadré par des clauses contractuelles types.</li>
-<li>Tailscale Inc., Canada (envoi des photos de cible) : achemine les données chiffrées, sans pouvoir les lire, et voit votre adresse IP.</li>
-<li>Infomaniak, Suisse (sauvegarde des photos de cible envoyées).</li>
+<li>Tailscale Inc., Canada (envoi des photos de cible et des avis) : achemine les données chiffrées, sans pouvoir les lire, et voit votre adresse IP.</li>
+<li>Infomaniak, Suisse (sauvegarde des photos de cible et des avis envoyés).</li>
 </ul>
 <p>La Commission européenne reconnaît à la Suisse et aux entreprises canadiennes un niveau de protection adéquat. Une copie des garanties est disponible sur demande à l'adresse ci-dessus.</p>
 <p>Vos données ne sont communiquées à personne d'autre, sauf quand vous les partagez vous-même (export, image de partage, vidéo, e-mail) ou si la loi l'impose.</p>
@@ -116,6 +118,7 @@
 <li>Photos de cible envoyées : tant qu'elles servent à entraîner la détection, ou jusqu'à votre demande de suppression. Elles disparaissent ensuite des sauvegardes en un an environ.</li>
 <li>Enregistrements Clarity : consultables 30 jours à compter de l'enregistrement.</li>
 <li>Données techniques de ML Kit : selon les règles de Google.</li>
+<li>Avis envoyés depuis l'application : 3 ans au plus, ou jusqu'à votre demande de suppression, en indiquant la date et l'heure de l'envoi. Ils disparaissent ensuite des sauvegardes en un an environ.</li>
 <li>E-mails envoyés à l'éditeur : le temps de vous répondre, puis 3 ans au plus.</li>
 </ul>
 <h2 id="s13">13. Sécurité</h2>
