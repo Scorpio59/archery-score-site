@@ -32,8 +32,8 @@ DELETE = {
 <p>Cette page concerne l'application <strong>Archery Score</strong>, éditée par <strong>Scorp Software</strong>. Le compte est facultatif : si vous ne vous êtes jamais connecté avec Google, vous n'avez pas de compte à supprimer.</p>
 <h2>Depuis l'application</h2>
 <ol>
-<li>Ouvrez le menu, puis touchez votre nom pour afficher <strong>Mon profil</strong>.</li>
-<li>Dans la partie sur le compte et la synchronisation, touchez <strong>Supprimer mon compte</strong>.</li>
+<li>Ouvrez le menu, puis touchez votre nom pour afficher votre <strong>Profil</strong>.</li>
+<li>Sous « Compte Google », touchez <strong>Supprimer mon compte</strong>.</li>
 <li>Confirmez. La suppression est immédiate et définitive.</li>
 </ol>
 <h2>Sans l'application</h2>
@@ -47,7 +47,7 @@ DELETE = {
 </ul>
 <h2>Ce qui n'est pas supprimé avec le compte</h2>
 <ul>
-<li><strong>Les données de votre téléphone</strong> (séances, matériel, profil, mesures de posture, photos de cible gardées). Pour tout effacer : Réglages › Effacer toutes les données, ou désinstallez l'application. Pour les photos seules : Réglages › Photos de cible › Supprimer.</li>
+<li><strong>Les données de votre téléphone</strong> (séances, matériel, profil, mesures de posture, photos de cible gardées). Pour tout effacer : Réglages › Effacer toutes les données, ou désinstallez l'application. Pour les photos seules : Réglages › Photos de cible › {photos_label}.</li>
 <li><strong>Les vidéos que vous avez enregistrées</strong> : elles sont dans la galerie de votre téléphone, dossier Movies/ArcheryScore.</li>
 <li><strong>Votre sauvegarde Google Drive</strong>, que l'éditeur ne peut pas voir. Supprimez le dossier « ArcheryScoreData » de votre Drive, puis retirez l'accès de l'application sur <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
 <li><strong>Le résultat de vos matchs passés</strong> sur le téléphone de vos adversaires.</li>
@@ -62,8 +62,8 @@ DELETE = {
 <p>This page is about the <strong>Archery Score</strong> app, published by <strong>Scorp Software</strong>. The account is optional: if you never signed in with Google, you have no account to delete.</p>
 <h2>From the app</h2>
 <ol>
-<li>Open the menu, then tap your name to show <strong>My profile</strong>.</li>
-<li>In the account and sync section, tap <strong>{delete_label}</strong>.</li>
+<li>Open the menu, then tap your name to show your <strong>Profile</strong>.</li>
+<li>Under “Google account”, tap <strong>{delete_label}</strong>.</li>
 <li>Confirm. Deletion is immediate and permanent.</li>
 </ol>
 <h2>Without the app</h2>
@@ -77,7 +77,7 @@ DELETE = {
 </ul>
 <h2>What is not deleted with the account</h2>
 <ul>
-<li><strong>The data on your phone</strong> (sessions, equipment, profile, posture measurements, target photos kept). To erase everything: Settings › {erase_label}, or uninstall the app. For the photos only: Settings › Target photos › Delete.</li>
+<li><strong>The data on your phone</strong> (sessions, equipment, profile, posture measurements, target photos kept). To erase everything: Settings › {erase_label}, or uninstall the app. For the photos only: Settings › Target photos › {photos_label}.</li>
 <li><strong>The videos you saved</strong>: they are in your phone's gallery, in the Movies/ArcheryScore folder.</li>
 <li><strong>Your Google Drive backup</strong>, which the publisher cannot see. Delete the “ArcheryScoreData” folder from your Drive, then remove the app's access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
 <li><strong>The result of your past matches</strong> on your opponents' phones.</li>
@@ -153,7 +153,7 @@ def main():
         texts = {d.get("name"): d.findtext("value") for d in ET.fromstring(show("Resources/Strings/" + ui["file"])).iter("data")}
         body = f'<p class="date">{ui["updated"].format(updated.strftime(ui["date"]))}</p>\n' + policy_html(texts["PrivacyPolicyContent"])
         (HERE / ui["privacy"]).write_text(page(lang, ui["privacy_title"], body, other["privacy"]), encoding="utf-8")
-        body = DELETE[lang].format(mail=MAIL_LINK, delete_label=texts["DeleteAccountAction"], erase_label=texts["ClearAllData"])
+        body = DELETE[lang].format(mail=MAIL_LINK, delete_label=texts["DeleteAccountAction"], erase_label=texts["ClearAllData"], photos_label=texts["SettingsPhotosClear"])
         (HERE / ui["delete"]).write_text(page(lang, ui["delete_title"], body, other["delete"]), encoding="utf-8")
     links = "".join(
         f'<h2 lang="{lang}">{"Français" if lang == "fr" else "English"}</h2>\n<p lang="{lang}">{ui["intro"]}</p>\n<ul lang="{lang}">\n<li><a href="{ui["privacy"]}">{ui["privacy_title"]}</a></li>\n<li><a href="{ui["delete"]}">{ui["delete_title"]}</a></li>\n</ul>\n'
