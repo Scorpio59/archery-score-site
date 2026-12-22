@@ -47,7 +47,7 @@ DELETE = {
 </ul>
 <h2>Ce qui n'est pas supprimé avec le compte</h2>
 <ul>
-<li><strong>Les données de votre téléphone</strong> (séances, matériel, profil, mesures de posture, photos de cible gardées). Désinstallez l'application pour tout effacer. Sans désinstaller : Réglages › Effacer toutes les données pour les séances, le matériel, le profil et la posture ; Réglages › Photos de cible › Supprimer pour les photos.</li>
+<li><strong>Les données de votre téléphone</strong> (séances, matériel, profil, mesures de posture, photos de cible gardées). Pour tout effacer : Réglages › Effacer toutes les données, ou désinstallez l'application. Pour les photos seules : Réglages › Photos de cible › Supprimer.</li>
 <li><strong>Les vidéos que vous avez enregistrées</strong> : elles sont dans la galerie de votre téléphone, dossier Movies/ArcheryScore.</li>
 <li><strong>Votre sauvegarde Google Drive</strong>, que l'éditeur ne peut pas voir. Supprimez le dossier « ArcheryScoreData » de votre Drive, puis retirez l'accès de l'application sur <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
 <li><strong>Le résultat de vos matchs passés</strong> sur le téléphone de vos adversaires.</li>
@@ -77,7 +77,7 @@ DELETE = {
 </ul>
 <h2>What is not deleted with the account</h2>
 <ul>
-<li><strong>The data on your phone</strong> (sessions, equipment, profile, posture measurements, target photos kept). Uninstall the app to erase everything. Without uninstalling: Settings › {erase_label} for sessions, equipment, profile and posture; Settings › Target photos › Delete for the photos.</li>
+<li><strong>The data on your phone</strong> (sessions, equipment, profile, posture measurements, target photos kept). To erase everything: Settings › {erase_label}, or uninstall the app. For the photos only: Settings › Target photos › Delete.</li>
 <li><strong>The videos you saved</strong>: they are in your phone's gallery, in the Movies/ArcheryScore folder.</li>
 <li><strong>Your Google Drive backup</strong>, which the publisher cannot see. Delete the “ArcheryScoreData” folder from your Drive, then remove the app's access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
 <li><strong>The result of your past matches</strong> on your opponents' phones.</li>
