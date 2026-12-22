@@ -47,14 +47,15 @@ DELETE = {
 </ul>
 <h2>Ce qui n'est pas supprimé avec le compte</h2>
 <ul>
-<li><strong>Les données de votre téléphone</strong> (séances, matériel, profil). Pour les effacer : Réglages › Effacer toutes les données, ou désinstallez l'application.</li>
+<li><strong>Les données de votre téléphone</strong> (séances, matériel, profil, mesures de posture, photos de cible gardées). Désinstallez l'application pour tout effacer. Sans désinstaller : Réglages › Effacer toutes les données pour les séances, le matériel, le profil et la posture ; Réglages › Photos de cible › Supprimer pour les photos.</li>
+<li><strong>Les vidéos que vous avez enregistrées</strong> : elles sont dans la galerie de votre téléphone, dossier Movies/ArcheryScore.</li>
 <li><strong>Votre sauvegarde Google Drive</strong>, que l'éditeur ne peut pas voir. Supprimez le dossier « ArcheryScoreData » de votre Drive, puis retirez l'accès de l'application sur <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
 <li><strong>Le résultat de vos matchs passés</strong> sur le téléphone de vos adversaires.</li>
 <li><strong>Les mesures d'utilisation Microsoft Clarity</strong>, si vous les aviez acceptées : elles ne sont pas liées à votre compte et disparaissent 30 jours après leur enregistrement.</li>
 <li><strong>Vos e-mails à l'éditeur</strong> : gardés le temps de vous répondre, puis 3 ans au plus.</li>
 </ul>
 <h2>Supprimer des données sans supprimer le compte</h2>
-<p><strong>Photos de cible envoyées pour améliorer la détection :</strong> elles arrivent sans votre identité. Écrivez à {mail} en indiquant la date et l'heure des volées concernées. Sans demande de votre part, elles sont gardées tant qu'elles servent à entraîner la détection.</p>
+<p><strong>Photos de cible envoyées pour améliorer la détection :</strong> elles arrivent sans votre identité. Écrivez à {mail} en indiquant la date et l'heure des volées concernées. Elles sont supprimées du serveur, puis disparaissent des sauvegardes en un an environ. Sans demande de votre part, elles sont gardées tant qu'elles servent à entraîner la détection.</p>
 <p>Pour toute autre donnée, écrivez à la même adresse. Le détail figure dans la <a href="confidentialite.html">politique de confidentialité</a>.</p>
 """,
     "en": """
@@ -76,14 +77,15 @@ DELETE = {
 </ul>
 <h2>What is not deleted with the account</h2>
 <ul>
-<li><strong>The data on your phone</strong> (sessions, equipment, profile). To erase it: Settings › {erase_label}, or uninstall the app.</li>
+<li><strong>The data on your phone</strong> (sessions, equipment, profile, posture measurements, target photos kept). Uninstall the app to erase everything. Without uninstalling: Settings › {erase_label} for sessions, equipment, profile and posture; Settings › Target photos › Delete for the photos.</li>
+<li><strong>The videos you saved</strong>: they are in your phone's gallery, in the Movies/ArcheryScore folder.</li>
 <li><strong>Your Google Drive backup</strong>, which the publisher cannot see. Delete the “ArcheryScoreData” folder from your Drive, then remove the app's access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
 <li><strong>The result of your past matches</strong> on your opponents' phones.</li>
 <li><strong>Microsoft Clarity usage data</strong>, if you had accepted it: it is not linked to your account and disappears 30 days after it was recorded.</li>
 <li><strong>Your emails to the publisher</strong>: kept as long as needed to reply, then 3 years at most.</li>
 </ul>
 <h2>Delete data without deleting the account</h2>
-<p><strong>Target photos sent to improve detection:</strong> they arrive without your identity. Write to {mail} with the date and time of the ends concerned. Unless you ask, they are kept as long as they are used to train the detection.</p>
+<p><strong>Target photos sent to improve detection:</strong> they arrive without your identity. Write to {mail} with the date and time of the ends concerned. They are deleted from the server, then disappear from the backups within about a year. Unless you ask, they are kept as long as they are used to train the detection.</p>
 <p>For any other data, write to the same address. Details are in the <a href="privacy.html">privacy policy</a>.</p>
 """,
 }
@@ -101,7 +103,7 @@ def policy_html(text: str) -> str:
 
     for line in text.splitlines():
         line = html.escape(line.strip(), quote=False).replace(MAIL, MAIL_LINK)
-        line = re.sub(r"(?<![\w/.@])((?:myaccount\.google\.com|microsoft\.com)/[\w/]+|cnil\.fr)", r'<a href="https://\1">\1</a>', line)
+        line = re.sub(r"(?<![\w/.@])((?:myaccount\.google\.com|policies\.google\.com|developers\.google\.com|microsoft\.com)/[\w/-]+|cnil\.fr)", r'<a href="https://\1">\1</a>', line)
         if line.startswith("• "):
             items.append(line[2:])
             continue
@@ -110,8 +112,9 @@ def policy_html(text: str) -> str:
             continue
         if m := re.fullmatch(r"(\d+)\. (.+)", line):
             out.append(f'<h2 id="s{m[1]}">{m[1]}. {m[2]}</h2>')
-        elif re.fullmatch(r".{1,80}\((facultatif|optional)\)", line):
-            out.append(f"<h3>{line}</h3>")
+        elif re.fullmatch(r".{1,80}\((facultatif|optional)\)|Composant Google ML Kit|Google ML Kit component|Autorisations demandées\s:|Permissions requested:", line):
+            title = line.rstrip(": \u00a0")
+            out.append(f"<h3>{title}</h3>")
         else:
             out.append(f"<p>{line}</p>")
     flush()

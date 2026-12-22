@@ -17,48 +17,71 @@
 <p>Scorp Software, publisher of the Archery Score app. For any question or request: <a href="mailto:Archeryscore@gmail.com">Archeryscore@gmail.com</a>.</p>
 <h2 id="s2">2. Key points</h2>
 <ul>
-<li>Without an account, your scores and equipment stay on your phone: the publisher has no access to them.</li>
+<li>Without an account, your scores, equipment and posture measurements stay on your phone: the publisher has no access to them.</li>
 <li>A Google account is optional. It is used for backup to your Google Drive, friends and two-phone matches.</li>
-<li>Microsoft Clarity is only turned on if you accept it (section 6).</li>
+<li>Your target photos only go to the publisher if you agree and press “Send the photos” (section 4).</li>
+<li>Videos are analysed on your phone. None is sent to the publisher (section 5).</li>
+<li>Usage measurement (Microsoft Clarity) is only turned on if you accept it (section 9).</li>
 <li>There are no ads and your data is not sold.</li>
 </ul>
 <h2 id="s3">3. Data saved on your phone</h2>
 <ul>
-<li>Profile: first name, last name, club, licence number, gender, age category, photo.</li>
-<li>Shooting: sessions, scores, arrow positions, place, wind, weather, notes, exams, training camps, opponents' names, posture measurements of filmed ends (figures only, no images).</li>
+<li>Profile: first name, last name, club, licence number, gender, age category, shooting hand, photo.</li>
+<li>Shooting: sessions, scores, arrow positions, place, wind, weather, notes, goals, exams, training camps, games and tournaments.</li>
+<li>How you felt, if you note it after a session: physical condition, technique, mental state, fatigue, satisfaction.</li>
+<li>Posture: measurements of filmed ends and your shoulder calibration. These are numbers, with no image.</li>
+<li>Other people: names of opponents and of players you add.</li>
 <li>Equipment: bows, arrows, settings, sight marks, presets.</li>
+<li>Target photos, only if you choose to keep them (section 4).</li>
 </ul>
-<p>This data stays in the app's local database, which the app does not encrypt: your phone's lock protects it. It is erased if you uninstall the app or clear its data. If Android backup is on, the system may also copy it to your Google backup.</p>
-<p>Permissions requested:</p>
+<p>This data stays in the app's own storage, which the app does not encrypt itself: your phone's lock protects it. It is erased if you uninstall the app. If Android backup is on, the system may also copy it to your Google backup.</p>
+<p>If you place a widget on your home screen, it shows your average, goal or session to anyone who can see that screen.</p>
+<h3>Permissions requested</h3>
 <ul>
-<li>Camera and images: profile photo, and photos of a target or score sheet. Photos are analysed on the phone and are not sent to the publisher, unless you choose to send target photos (see below).</li>
-<li>Notifications: created on the phone.</li>
+<li>Camera: profile photo, target photo, delayed video.</li>
+<li>Images: to choose a profile photo, a target photo or a screenshot to attach to your feedback.</li>
+<li>Microphone: voice entry of scores (section 6).</li>
+<li>Notifications: for example a new friend request. They are created on the phone.</li>
 <li>Internet and network state: the online features in this policy.</li>
 <li>Vibration: touch feedback.</li>
 </ul>
-<p>The app does not ask for your location: a session's place is whatever you type.</p>
-<h3>Target photos to improve detection (optional)</h3>
+<p>You can refuse the camera, microphone, images and notifications: only the features concerned will not work. The app does not ask for your location: a session's place is whatever you type.</p>
+<h2 id="s4">4. Target photos</h2>
+<p>Reading the arrows: the photo is analysed on your phone to find the arrows. The app does not keep it once the end is checked, unless you turn on “Keep photos to improve detection” in Settings &gt; Target photos.</p>
+<h3>Sending to the publisher (optional)</h3>
 <p>Purpose: to train the detection of arrows in photos.</p>
 <p>Legal basis: your consent, given by ticking the box in Settings &gt; Target photos. Without it, nothing is sent and the app works the same.</p>
-<p>If you turn on “Keep photos to improve detection”, the app keeps the photos of the ends you check on your phone. They are only sent when you press “Send the photos”: the photos, the position and score of the arrows, the type of target and scoring, and the date of the end. Before sending, the app removes the information attached to the photos (location, date, phone model). Your name, email and account are not included.</p>
-<p>The photos are received on a server run by the publisher in France, and copied to its backups, one of which is in Switzerland (Infomaniak). Transport goes through Tailscale, which carries the encrypted data and sees your IP address; the publisher's server does not record it. Once received, the photos are deleted from your phone.</p>
-<p>You can untick the box at any time: nothing more is sent. As the photos arrive without your identity, give the date and time of the ends concerned if you ask for them to be deleted. Frame the target only, without anyone in the picture.</p>
-<h2 id="s4">4. Google account and backup (optional)</h2>
+<p>The photos kept are only sent when you press “Send the photos”. What is sent: the photos, the position and score of the arrows, what the app had detected, the type of target and scoring, and the date and time of the end. Before sending, the app removes the information attached to the photos (location, date, phone model). Your name, email and account are not included. Once received, the photos are deleted from the app.</p>
+<p>The photos are received on a server run by the publisher in France, and copied to its backups, one of which is in Switzerland. They are not published. Your IP address is used to carry the data; the publisher's server does not record it.</p>
+<p>You can untick the box at any time: nothing more is sent. The photos arrive without your identity: to ask for their deletion, give the date and time of the ends concerned. A detection model that has already been trained is not changed by this deletion.</p>
+<p>Frame the target only, without anyone in the picture.</p>
+<h2 id="s5">5. Delayed video and posture analysis</h2>
+<p>When you use the delayed video, the camera films without sound. The images stay in the phone's memory while you review them, then disappear. A video is only saved if you ask for it: it goes to your phone's gallery, where your own backup apps may copy it.</p>
+<p>The app finds points of the body (shoulders, elbows, hands…) to measure posture. It keeps the measurements of each end, with no image, in Analysis &gt; Posture. You can choose not to keep them, end by end. These measurements are not used to identify anyone and are not medical advice.</p>
+<p>If you film someone else, ask for their agreement first, and that of their parents if they are a minor.</p>
+<h3>Google ML Kit component</h3>
+<p>Finding the points of the body uses ML Kit, a Google component that runs on your phone. According to Google, neither the images nor the results are sent to it. However, ML Kit does send Google technical data: phone model and version, app version, installation identifier, processing times, settings used and errors. Google uses it for diagnostics and ML Kit usage statistics. The publisher does not receive this data.</p>
+<p>Legal basis: the publisher's legitimate interest in providing a posture analysis that works. The app only uses ML Kit for the delayed video. You can object to this processing by writing to the publisher, or avoid it by not using the delayed video.</p>
+<p>ML Kit terms: <a href="https://developers.google.com/ml-kit/terms">developers.google.com/ml-kit/terms</a></p>
+<h2 id="s6">6. Voice entry of scores (optional)</h2>
+<p>Legal basis: performance of the feature you request.</p>
+<p>The microphone only listens when you turn on voice entry, until you stop it. The app uses your phone's speech recognition, often provided by Google. Depending on your device and its settings, this service may send the sound to its servers to turn it into text, under its own privacy rules. The app records neither the sound nor the text: it only keeps the scores.</p>
+<h2 id="s7">7. Google account and backup (optional)</h2>
 <p>Legal basis: performance of the service you request.</p>
 <p>When you sign in, you allow the app to receive your Google identifier, email address, name and photo from Google. Your Google password is never passed to the app.</p>
-<p>When you start a sync, the app copies your profile, sessions, equipment, sight marks, presets, exam badges, training camps and posture measurements to an “ArcheryScoreData” folder in your Google Drive. The permission requested (drive.file) only gives access to files the app created. The publisher has no access to your Drive.</p>
+<p>When you start a sync, the app copies to an “ArcheryScoreData” folder in your Google Drive: your profile, your sessions and how you felt, your posture measurements, your equipment, sight marks, presets, exam badges, training camps, games and tournaments, with the names of the players you added. Photos and videos are not copied there. The permission requested (drive.file) only gives access to files the app created. The publisher has no access to your Drive.</p>
 <p>You can delete this folder from Google Drive and remove the app's access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
-<p>Data received from Google is used only for these features. It is neither sold nor used for advertising, in line with the Google API Services User Data Policy, including the Limited Use requirements.</p>
-<h2 id="s5">5. Friends and two-phone matches (optional)</h2>
+<p>Data received from Google is used only for sign-in, backup, your profile, friends and matches. It is neither sold nor used for advertising, in line with the Google API Services User Data Policy, including the Limited Use requirements.</p>
+<h2 id="s8">8. Friends and two-phone matches (optional)</h2>
 <p>Legal basis: performance of the service you request.</p>
 <p>These features use the Supabase service, whose database is hosted in Paris.</p>
 <ul>
 <li>Sign-in: your Google identifier, email, name and photo are used to create your Supabase account.</li>
 <li>Friends: opening the Friends page creates a profile with your email, display name and a link to your photo. Other signed-in users can find you by email or name. Your friend requests and friendships are also saved.</li>
-<li>Matches: both players' identities, invitations, distance, format, scores and points per end, result. Your opponent receives this information.</li>
+<li>Matches: both players' identities, invitations, distance, format, scores and points per end, result. Your opponent receives this information. Your notes and how you felt are not sent to them.</li>
 </ul>
 <p>The publisher, who administers this database, can access it to run the service and handle your requests.</p>
-<h2 id="s6">6. Usage measurement (Microsoft Clarity)</h2>
+<h2 id="s9">9. Usage measurement (Microsoft Clarity)</h2>
 <p>Purpose: to understand how the app is used, fix problems and improve it.</p>
 <p>Legal basis: your consent, requested on the Home screen. If you do not answer or refuse, Clarity does not start and the app works the same.</p>
 <p>If you accept, each time the app opens, Clarity collects:</p>
@@ -70,38 +93,44 @@
 </ul>
 <p>Recordings therefore do not show your name, notes or photos. According to Microsoft, the keyboard, notifications and navigation bars are not recorded. The app does not send your email or name to Clarity as an identifier.</p>
 <p>The data waits on the phone and then goes to Microsoft, by default only on an unmetered network such as Wi-Fi. The publisher and Microsoft can access it.</p>
-<p>You can withdraw your agreement at any time in Settings &gt; Privacy: collection on your phone then stops. Withdrawal does not affect what was collected before, which disappears at the end of the period given in section 8.</p>
+<p>You can withdraw your agreement at any time in Settings &gt; Privacy: collection on your phone then stops. Withdrawal does not affect what was collected before, which disappears at the end of the period given in section 12.</p>
 <p>Microsoft Privacy Statement: <a href="https://microsoft.com/privacy/privacystatement">microsoft.com/privacy/privacystatement</a></p>
-<h2 id="s7">7. Recipients and transfers outside the European Union</h2>
+<h2 id="s10">10. Your feedback and emails</h2>
+<p>Legal basis: the publisher's legitimate interest in answering your messages and improving the app.</p>
+<p>The feedback button prepares an email in your mail app. Nothing leaves until you send it yourself. It contains your rating, your remarks, the screenshot you chose, the app version, the Android version and the phone model: you can read and change all of it. The publisher also receives your email address. Its mailbox is hosted by Google (Gmail).</p>
+<h2 id="s11">11. Recipients and transfers outside the European Union</h2>
 <ul>
-<li>Google (sign-in, Drive): under the privacy rules of your Google account.</li>
+<li>Google (sign-in, Drive, ML Kit, Gmail, and speech recognition if your phone uses Google's): under Google's privacy rules, with possible transfers to the United States. See <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
 <li>Supabase Pte. Ltd., Singapore (accounts, friends, matches): hosted in Paris on Amazon Web Services. Access from outside the Union remains possible and is covered by the European Commission's standard contractual clauses (Decision 2021/914).</li>
 <li>Microsoft Ireland Operations Limited (Clarity): stored on Microsoft Azure, with possible transfer to Microsoft Corporation in the United States, covered by standard contractual clauses.</li>
+<li>Tailscale Inc., Canada (sending target photos): carries the encrypted data, without being able to read it, and sees your IP address.</li>
+<li>Infomaniak, Switzerland (backup of the target photos you sent).</li>
 </ul>
-<p>A copy of the safeguards is available on request at the address above.</p>
-<p>Your data is not disclosed to anyone else, except when you share it yourself (export, share image, email) or where the law requires it.</p>
-<h2 id="s8">8. Retention periods</h2>
+<p>The European Commission recognises Switzerland and Canadian businesses as providing adequate protection. A copy of the safeguards is available on request at the address above.</p>
+<p>Your data is not disclosed to anyone else, except when you share it yourself (export, share image, video, email) or where the law requires it.</p>
+<h2 id="s12">12. Retention periods</h2>
 <ul>
-<li>Phone: until you uninstall the app or clear its data.</li>
+<li>Phone: until you erase the data or uninstall the app. Videos saved to the gallery stay there until you delete them.</li>
 <li>Google Drive: as long as you keep the folder.</li>
 <li>Account, friends and matches on Supabase: until your account is deleted.</li>
+<li>Target photos you sent: as long as they are used to train the detection, or until you ask for their deletion. They then disappear from the backups within about a year.</li>
 <li>Clarity recordings: available for 30 days from recording.</li>
-<li>Target photos you sent: as long as they are used to train the detection, or until you ask for their deletion.</li>
+<li>ML Kit technical data: under Google's rules.</li>
 <li>Emails sent to the publisher: as long as needed to reply, then 3 years at most.</li>
 </ul>
-<h2 id="s9">9. Security</h2>
-<p>Exchanges with Google, Supabase and Microsoft are encrypted (HTTPS). Sign-in tokens are kept in the phone's secure storage. No measure can guarantee absolute security, however.</p>
-<h2 id="s10">10. Your rights</h2>
-<p>You can ask for access to your data, its rectification, erasure, restriction of processing and portability. You can also withdraw your consent at any time and give instructions about your data after your death.</p>
-<p>Write to <a href="mailto:Archeryscore@gmail.com">Archeryscore@gmail.com</a>, preferably from your account's address. You will receive a reply within one month. To delete your account, open My profile &gt; Delete my account. Your Supabase account, friends and shared matches are then erased; an opponent keeps the result of your past matches on their phone. The data on your phone and your Google Drive folder belong to you and are not touched: you can delete them yourself (sections 3 and 4). You can also ask for deletion by email.</p>
+<h2 id="s13">13. Security</h2>
+<p>Exchanges with Google, Supabase, Microsoft and the publisher's server are encrypted (HTTPS). Sign-in tokens are kept in the phone's secure storage. No measure can guarantee absolute security, however.</p>
+<h2 id="s14">14. Your rights</h2>
+<p>You can ask for access to your data, its rectification, erasure, restriction of processing and portability. You can object to processing based on legitimate interest (sections 5 and 10), withdraw your consent at any time, and give instructions about your data after your death.</p>
+<p>Write to <a href="mailto:Archeryscore@gmail.com">Archeryscore@gmail.com</a>, preferably from your account's address. You will receive a reply within one month. To delete your account, open My profile &gt; Delete my account. Your Supabase account, friends and shared matches are then erased; an opponent keeps the result of your past matches on their phone. The data on your phone and your Google Drive folder belong to you and are not touched: you can delete them yourself (sections 3 and 7). You can also ask for deletion by email.</p>
 <p>You can lodge a complaint with the French data protection authority (CNIL): 3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07, <a href="https://cnil.fr">cnil.fr</a>, or with the authority of your own country.</p>
-<h2 id="s11">11. Providing data</h2>
+<h2 id="s15">15. Providing data</h2>
 <p>No data is required to use the app without an account. Without a Google account, backup, friends and two-phone matches are not available.</p>
-<h2 id="s12">12. Minors</h2>
-<p>Under 15, online features must be used with the agreement of a holder of parental authority, who can ask for the data to be deleted at the address above.</p>
-<h2 id="s13">13. Automated decisions</h2>
-<p>No decision producing legal effects or significantly affecting you is made automatically.</p>
-<h2 id="s14">14. Changes</h2>
+<h2 id="s16">16. Minors</h2>
+<p>Under 15, online features, sending photos and usage measurement require the agreement of a holder of parental authority, who can ask for the data to be deleted at the address above.</p>
+<h2 id="s17">17. Automated decisions</h2>
+<p>Arrow reading and the posture score are calculated automatically, to help you. No decision producing legal effects or significantly affecting you is made automatically.</p>
+<h2 id="s18">18. Changes</h2>
 <p>The date at the top of this page shows the latest update. Any important change will be announced in the app.</p>
 </main>
 <footer><a href="privacy.html">Privacy policy</a><a href="delete-account.html">Delete your account and data</a><span>Scorp Software · <a href="mailto:Archeryscore@gmail.com">Archeryscore@gmail.com</a></span></footer>
